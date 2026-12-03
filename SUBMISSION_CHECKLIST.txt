@@ -1,0 +1,8 @@
+Before submission:
+[ ] Import database.sql in phpMyAdmin
+[ ] Run go mod tidy
+[ ] Create admin with cmd/seedadmin (environment variables)
+[ ] Run go run . and test login / CRUD / API demo
+[ ] Create PUBLIC GitHub repository
+[ ] git init, add, commit, set remote, push
+[ ] Open public repo URL and submit it
